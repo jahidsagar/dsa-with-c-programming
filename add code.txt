@@ -1,0 +1,25 @@
+    "What is DSA": {
+        "video": "https://www.youtube.com/watch?v=HJDrrZduDc8",  # Replace with your actual video
+        "codes": {
+            "C": """
+No Code
+""",
+            "C++": """
+No Code
+""",
+            "Java": """
+No Code
+"""
+        }
+    },
+
+
+-------------
+"Linked List": {
+    "video": "YOUTUBE_LINK",
+    "codes": {
+        "C": "...",
+        "C++": "...",
+        "Java": "..."
+    }
+}
