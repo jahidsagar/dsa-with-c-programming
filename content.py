@@ -109,6 +109,46 @@ No Code
         }
     },
 
+    "Find the max and min value from an array - Linear Search": {
+        "video": "https://www.youtube.com/watch?v=PORIPPukrCw",  # Replace with your own
+        "codes": {
+            "C": """
+#include <stdio.h>
+
+void findMax(int arr[], int len){
+    int max = arr[0];
+    for(int i = 1;i<len;i++){
+        if(arr[i] > max) max = arr[i];
+    }
+    printf("%d\\n", max);
+}
+
+
+void findMin(int arr[], int len){
+    int min = arr[0];
+    for(int i = 1;i<len;i++){
+        if(arr[i] < min) min = arr[i];
+    }
+    printf("%d\\n", min);
+}
+int main()
+{
+    int arr[] = {6,4,3,8,1};
+    int len = sizeof(arr)/ sizeof(int);
+
+    findMin(arr, len);
+    return 0;
+}
+""",
+            "CPP": """
+No Code
+""",
+            "Java": """
+No Code
+"""
+        }
+    },
+
     
 }
 
