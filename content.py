@@ -149,6 +149,73 @@ No Code
         }
     },
 
+    "Count the  frequency of a number": {
+        "video": "https://www.youtube.com/watch?v=gqSGJmgYxE8",  # Replace with your own
+        "codes": {
+            "C": """
+#include <stdio.h>
+int countFrequency(int arr[], int len, int target){
+    int count = 0;
+    for(int i = 0;i<len;i++){
+        if(arr[i] == target) count++;
+    }
+    return count;
+}
+int main()
+{
+    int arr[] = {4,3,2,3,2,4,2,6};
+    int len = sizeof(arr)/ sizeof(int);
+    int target;
+    scanf("%d", &target);
+    int result = countFrequency(arr, len, target);
+    printf("%d\n",result);
+
+
+    return 0;
+}
+""",
+            "CPP": """
+No Code
+""",
+            "Java": """
+No Code
+"""
+        }
+    },
+
+     "Find the second max of an array": {
+        "video": "https://www.youtube.com/watch?v=fTqiojnndZs",  # Replace with your own
+        "codes": {
+            "C": """
+#include <stdio.h>
+
+int main(){
+
+    int arr[] = {4,3,2,5,1};
+    int len = sizeof(arr)/ sizeof(int);
+
+    int max = arr[0];
+    int second = max;
+
+    for(int i = 0;i<len;i++){
+        if(arr[i] > max) {
+            second = max;
+            max = arr[i];
+        }
+        if(arr[i] < max && arr[i] > second) second = arr[i];
+    }
+    printf("%d",second);
+    return 0;
+}
+""",
+            "CPP": """
+No Code
+""",
+            "Java": """
+No Code
+"""
+        }
+    },
     
 }
 
