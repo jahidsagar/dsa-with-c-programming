@@ -168,7 +168,7 @@ int main()
     int target;
     scanf("%d", &target);
     int result = countFrequency(arr, len, target);
-    printf("%d\n",result);
+    printf("%d\\n",result);
 
 
     return 0;
@@ -189,22 +189,25 @@ No Code
             "C": """
 #include <stdio.h>
 
-int main(){
-
-    int arr[] = {4,3,2,5,1};
+int main()
+{
+    int arr[] = {4,4,4,4};
     int len = sizeof(arr)/ sizeof(int);
 
     int max = arr[0];
-    int second = max;
+    int smax = arr[0];
 
     for(int i = 0;i<len;i++){
-        if(arr[i] > max) {
-            second = max;
+        if(arr[i] > max){
+            smax = max;
             max = arr[i];
         }
-        if(arr[i] < max && arr[i] > second) second = arr[i];
+        if(arr[i] < max && arr[i] > smax ) smax = arr[i];
     }
-    printf("%d",second);
+
+    if(max == smax) printf("No second max value\\n");
+    else printf("Second max: %d\\n", smax);
+
     return 0;
 }
 """,
