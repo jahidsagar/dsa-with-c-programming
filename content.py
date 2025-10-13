@@ -219,6 +219,63 @@ No Code
 """
         }
     },
+
+    "Intro to Binary Search: theory and Example": {
+        "video": "https://www.youtube.com/watch?v=qJQJ1OrKgoY",  # Replace with your actual video
+        "codes": {
+            "C": """
+No Code
+""",
+            "C++": """
+No Code
+""",
+            "Java": """
+No Code
+"""
+        }
+    },
+
+    "Binary Search Implementation": {
+        "video": "https://www.youtube.com/watch?v=R27neXP7Ro0",  # Replace with your actual video
+        "codes": {
+            "C": """
+#include <stdio.h>
+
+int binarySearch(int arr[], int target,int low, int high){
+    while(low <= high){
+        int mid = (low + high)/2;
+        if(arr[mid] == target) return mid;
+
+        if(target > arr[mid]) low = mid + 1;
+        else high = mid -1;
+    }
+    return -1;
+}
+int main()
+{
+    int arr[] = {6,8,10,13,45,67};
+    int len = sizeof(arr)/ sizeof(int);
+    int target = 90;
+    int result = binarySearch(arr, target, 0, len-1);
+    printf("%d", result);
+
+    return 0;
+}
+
+""",
+            "C++": """
+No Code
+""",
+            "Java": """
+No Code
+"""
+        }
+    },
+
+    
+    
+
+    
     
 }
 
